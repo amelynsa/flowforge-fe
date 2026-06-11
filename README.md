@@ -1,36 +1,101 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+---
 
-First, run the development server:
+# 🎨 📌 FRONTEND README (flowforge-fe)
+
+```md
+# FlowForge Frontend 🎨
+
+Real-Time Multi-Tenant Workflow Orchestration Engine (Frontend UI)
+
+---
+
+## 📌 Overview
+
+FlowForge Frontend adalah antarmuka pengguna untuk sistem workflow orchestration berbasis DAG.
+
+Frontend ini memungkinkan user untuk:
+- Membuat workflow
+- Mengelola workflow
+- Menjalankan workflow
+- Melihat execution status & history
+
+---
+
+## ⚙️ Tech Stack
+
+- Next.js (App Router)
+- React.js
+- Tailwind CSS
+- Axios
+- React Flow (DAG visualization)
+
+---
+
+## ✨ Features
+
+### ✅ Implemented
+
+- Authentication UI (Login/Register)
+- Workflow dashboard
+- Create & manage workflow
+- Visual DAG representation
+- Workflow execution trigger
+- Execution status tracking
+- API integration with backend
+
+---
+
+### ⚠️ Limitations (MVP Scope)
+
+- Real-time update belum WebSocket (masih polling)
+- DAG editor masih basic (belum full drag-drop advanced)
+- Belum ada CI/CD pipeline
+- Belum ada testing UI automation
+- UI masih fokus MVP (belum production polish)
+
+---
+
+## 🧠 UI Concept
+
+Workflow direpresentasikan sebagai graph:
+A → B → C
+
+User dapat:
+- Membuat node
+- Menghubungkan edge
+- Menjalankan workflow
+- Melihat status execution
+
+---
+
+## 🚀 How to Run
 
 ```bash
+git clone https://github.com/username/flowforge-fe.git
+cd flowforge-fe
+
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+🌐 Environment Variables
+NEXT_PUBLIC_API_URL=http://localhost:8000/api
+🔗 Backend Integration
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Frontend ini terhubung ke backend FlowForge melalui REST API.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Pastikan backend sudah berjalan sebelum menjalankan frontend.
 
-## Learn More
+📊 Example Workflow UI Flow
+User login
+Create workflow
+Add nodes & edges
+Submit workflow
+Trigger execution
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+View execution status
+🧪 Trade-offs & Design Decisions
+Fokus ke usability dibanding visual polish
+API-first architecture
+React Flow digunakan untuk graph abstraction
+Polling digunakan untuk status update
